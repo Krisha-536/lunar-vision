@@ -1,0 +1,35 @@
+# Lunar Vision
+
+Lunar Vision is a web application that displays moon phase data for a selected date using a real-time astronomy API.
+
+The project focuses on working with external data and presenting it in a simple, structured way.
+
+## Features
+
+* Displays moon phase for a selected date
+* Shows illumination percentage
+* Provides moonrise and moonset timings
+* Includes an observation score based on lunar conditions
+* Allows comparison between two dates
+
+## Tech Stack
+
+* HTML
+* CSS
+* JavaScript
+* Fetch API
+
+## Data Source
+
+Moon data is fetched using the IPGeolocation Astronomy API.
+
+## What I Learned
+
+* Fetching and handling API data in JavaScript
+* Structuring a frontend project
+* Writing logic to interpret and present data
+* Improving layout and user interaction step by step
+
+## Note
+
+This project is part of my learning process as I continue building a foundation in development and data related concepts.

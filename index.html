@@ -2,20 +2,39 @@
 <html lang="en">
 
 <head>
-    <title>Moon Dashboard</title>
+    <title>Lunar Vision</title>
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-    <h1>Moon Dashboard</h1>
+    <h1>Lunar Vision</h1>
 
     <div class="container">
-        <input type="date" id="date">
-        <button onclick="getMoonPhase()">Check Phase</button>
+
+        <div class="input-group">
+            <input type="date" id="date">
+            <input type="date" id="date2" style="display:none;">
+        </div>
+
+        <div class="button-group">
+            <button onclick="getMoonPhase()">Check Data</button>
+            <button onclick="showCompare()">Compare Mode</button>
+            <button onclick="compareMoon()">Run Compare</button>
+        </div>
+
     </div>
 
-    <div id="result"></div>
+    <h2>Astro Data</h2>
+
+    <div class="dashboard">
+        <div class="card" id="phaseCard">Phase: --</div>
+        <div class="card" id="illumCard">Illumination: --</div>
+        <div class="card" id="riseCard">Moonrise: --</div>
+        <div class="card" id="setCard">Moonset: --</div>
+    </div>
+
+    <div id="insight" class="insight"></div>
 
     <script src="script.js"></script>
 </body>
